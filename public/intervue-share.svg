@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+ <title id="t">InterVue — Interview practice</title>
+ <desc id="d">An original indigo and orange social card with a conceptual speech wave and three feature labels: questions, mock sessions, progress.</desc>
+ <defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111320"/><stop offset=".65" stop-color="#1c2140"/><stop offset="1" stop-color="#28204a"/></linearGradient>
+  <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#4e58bb"/><stop offset="1" stop-color="#975fe9"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#9e92d6" opacity=".13"/></pattern>
+ </defs>
+ <rect width="1200" height="630" fill="url(#bg)"/>
+ <rect width="1200" height="630" fill="url(#dots)"/>
+ <g font-family="DejaVu Sans,Arial,sans-serif">
+  <rect x="64" y="58" width="68" height="68" rx="18" fill="url(#g)"/>
+  <path d="M80 89h36m-25-13v26m12-31v35" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M117 60l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#ffcf91"/>
+  <text x="151" y="104" font-size="26" fill="#cfcbef" font-weight="700" letter-spacing="2">INTERVIEW PRACTICE</text>
+  <text x="60" y="247" font-size="112" font-weight="700" fill="#f7f5ff" letter-spacing="-3">InterVue</text>
+  <text x="66" y="308" font-size="39" fill="#f7f5ff" font-weight="600">Practice with purpose.</text>
+  <text x="66" y="352" font-size="23" fill="#c9cbe5">Prepare, review responses and track your progress.</text>
+  <g font-size="19" font-weight="700">
+   <rect x="64" y="418" width="151" height="48" rx="24" fill="#303660" stroke="#8077ba"/><text x="85" y="449" fill="#e8e8ff">Questions</text>
+   <rect x="227" y="418" width="194" height="48" rx="24" fill="#303660" stroke="#8077ba"/><text x="248" y="449" fill="#e8e8ff">Mock sessions</text>
+   <rect x="433" y="418" width="142" height="48" rx="24" fill="#303660" stroke="#8077ba"/><text x="454" y="449" fill="#e8e8ff">Progress</text>
+  </g>
+  <text x="66" y="566" font-size="19" font-weight="600" fill="#ffbd75">intervue-grow.vercel.app</text>
+ </g>
+ <g transform="translate(755 110)">
+  <rect x="0" y="0" width="360" height="402" rx="32" fill="#14192d" stroke="#7771aa" stroke-width="2"/>
+  <rect x="30" y="30" width="300" height="67" rx="16" fill="#222942"/>
+  <circle cx="64" cy="63" r="17" fill="#685ac3"/>
+  <path d="M60 63h8M64 59v8" stroke="#f4edff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="92" y="70" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="650" fill="#edebf8">Practice session</text>
+  <path d="M39 137h215q15 0 15 15v43q0 15-15 15H74l-25 17v-17H39q-15 0-15-15v-43q0-15 15-15z" fill="#333c67" stroke="#7277bd"/>
+  <path d="M50 173h15m9-14v28m13-23v18m13-29v40m13-21h15m13-10v20m13-17h16m12-10v24m13-15h25" fill="none" stroke="#c9b7fc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M306 247H105q-15 0-15 15v42q0 15 15 15h164l20 16v-16h17q15 0 15-15v-42q0-15-15-15z" fill="#4c3969" stroke="#8877b8"/>
+  <path d="M117 277h40m-40 11h145m-145 11h94" stroke="#e0c7ff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="180" cy="364" r="16" fill="#e0a76b"/>
+  <path d="M176 360l4 4 8-9" fill="none" stroke="#161b2d" stroke-width="3" stroke-linecap="round"/>
+ </g>
+</svg>
