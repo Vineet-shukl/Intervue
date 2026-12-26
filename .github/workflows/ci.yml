@@ -31,3 +31,6 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Verify built brand metadata and local preview assets
+        run: node scripts/check-brand.mjs

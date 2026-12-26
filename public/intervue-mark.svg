@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+ <title id="t">InterVue speech and sparkle mark</title>
+ <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#4e58bb"/><stop offset="1" stop-color="#975fe9"/></linearGradient></defs>
+ <rect width="64" height="64" rx="15" fill="#141525"/>
+ <path d="M15 19a9 9 0 019-9h17a11 11 0 0111 11v19a10 10 0 01-10 10H27l-11 7v-9a11 11 0 01-5-9V25a9 9 0 014-6z" fill="url(#g)"/>
+ <path d="M22 34h6m-3-6v12m9-16v20m9-15v10" stroke="#f4f1ff" stroke-width="3" stroke-linecap="round"/>
+ <path d="M46 8l2.1 5.9L54 16l-5.9 2.1L46 24l-2.1-5.9L38 16l5.9-2.1z" fill="#ffbf74" stroke="#141525" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>
